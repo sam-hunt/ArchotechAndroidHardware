@@ -118,7 +118,7 @@ All patches run from `ArchotechAndroidHardwareHarmony`'s `[StaticConstructorOnSt
 
 ## Debugging
 
-Use the `rimworld-logs` skill (Player.log locations, `[Archotech Android Hardware]` prefix, `ilspycmd` against `Assembly-CSharp.dll` and `VREAndroids.dll`). VREA's XML lives at `$RIMWORLD_PATH/../../workshop/content/294100/2975771801/1.6/Defs/`; VEF is `2023507013`, VFE Power `2062943477`.
+Use the `rimworld-logs` skill (Player.log locations, `[Archotech Android Hardware]` prefix, `ilspycmd` against `Assembly-CSharp.dll` and `VREAndroids.dll`, and `spirv-dump.py` for the 1.7 shaders' math and exact uniform names, which is where `Docs/ThanaticFX_APIReference.md`'s silhouette shader section comes from). VREA's XML lives at `$RIMWORLD_PATH/../../workshop/content/294100/2975771801/1.6/Defs/`; VEF is `2023507013`, VFE Power `2062943477`.
 
 ## Testing
 

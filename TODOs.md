@@ -52,6 +52,11 @@ call before implementation; see RELEASE_READINESS_AUDIT.md for the open question
   (`Corpse_GetInspectString_TrimTrailingNewline`, `Graphic_PawnBodySilhouette`
   `_DetailScrollSpeed` case bug)
 - Neutro infusion operation upstream feature PR?
+- `Cloudy_C`, named by all three silhouette auras' `_MultiplyTexB` (copied from Core's
+  `Mote_ResurrectAbility`), ships in no 1.7 `Assets.zip`; the 1.7 shader multiplies the two
+  clouds, so the cloud term goes dark there and only the speckles show. On 1.6 the clouds show.
+  Decide whether to switch to `Cloudy_A` (MedicWarcasket's choice; it changes the 1.6 look,
+  which was verified with the empty slot) **(decision)**, then re-verify both reactors' auras
 
 ## Localization
 
