@@ -54,7 +54,11 @@ internal static class ArchotechAndroidHardwareHarmony
     static ArchotechAndroidHardwareHarmony()
     {
         var harmony = new Harmony("shunter.archotechandroidhardware");
-        harmony.PatchAll();
+        // The assembly is named through a type of ours: Harmony 3 obsoletes the
+        // parameterless PatchAll(), whose caller detection can fail after inlining or
+        // tail calls, and Assembly.GetExecutingAssembly() has returned Harmony's own
+        // assembly from a constructor another mod patched (HarmonyRimWorld #52).
+        harmony.PatchAll(typeof(ArchotechAndroidHardwareHarmony).Assembly);
         Log.Message($"[Archotech Android Hardware] Initialized with {harmony.GetPatchedMethods().EnumerableCount()} patches.");
 
         // Defs are loaded by now; push the saved psychic-sensitivity offset into the
