@@ -62,4 +62,5 @@ A: Some of the grunt code, and most localizations. I'm a software engineer by tr
 [hr][/hr]
 [h2]Links[/h2]
 [url=https://github.com/sam-hunt/ArchotechAndroidHardware]GitHub[/url] - Source code, bug reports, and feature requests
+Art by [url=https://steamcommunity.com/profiles/76561198094174176/myworkshopfiles/?appid=294100]IcingWithCheeseCake[/url]
 Built for [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2975771801]Vanilla Races Expanded - Android[/url] by Oskar Potocki and the Vanilla Expanded team.

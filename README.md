@@ -69,5 +69,6 @@ Translations are welcome too — see [CONTRIBUTING.md](CONTRIBUTING.md). For dev
 ## Credits
 
 - **Author:** Sam Hunt
+- **Art:** [IcingWithCheeseCake](https://steamcommunity.com/profiles/76561198094174176/myworkshopfiles/?appid=294100)
 - **Built for:** [Vanilla Races Expanded - Android](https://steamcommunity.com/sharedfiles/filedetails/?id=2975771801) by Oskar Potocki & the Vanilla Expanded team
 - **Tools:** [Claude Code](https://claude.ai/code)
