@@ -11,30 +11,27 @@
     under the AllowMix filter path (ThingFilter.Allows(Thing) unwraps minified
     things and falls through to the ThingDef check for non-minified items).
 
-    Biotech is already a hard requirement of this mod (and of VREA), so this
-    gate is defensive — it documents intent and protects against future
-    reuse/repackaging where Biotech might not be guaranteed.
+    Biotech is already a hard requirement of this mod (and of VREA), so the
+    MayRequire on the added list items is defensive — it documents intent and
+    protects against future reuse/repackaging where Biotech might not be
+    guaranteed. MayRequire is checked by package id; the Royalty patch beside
+    this one explains why PatchOperationFindMod is not used for DLCs.
   -->
-  <Operation Class="PatchOperationFindMod">
-    <mods>
-      <li>Biotech</li>
-    </mods>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationAdd">
-          <xpath>/Defs/RecipeDef[defName="AAH_MakeNeutrosynthesizer"]/ingredients/li[filter/thingDefs/li="InfiniteChemreactor"]/filter/thingDefs</xpath>
-          <value>
-            <li>NanostructuringChip</li>
-          </value>
-        </li>
-        <li Class="PatchOperationAdd">
-          <xpath>/Defs/RecipeDef[defName="AAH_MakeNeutrosynthesizer"]/fixedIngredientFilter/thingDefs</xpath>
-          <value>
-            <li>NanostructuringChip</li>
-          </value>
-        </li>
-      </operations>
-    </match>
+  <Operation Class="PatchOperationSequence">
+    <operations>
+      <li Class="PatchOperationAdd">
+        <xpath>/Defs/RecipeDef[defName="AAH_MakeNeutrosynthesizer"]/ingredients/li[filter/thingDefs/li="InfiniteChemreactor"]/filter/thingDefs</xpath>
+        <value>
+          <li MayRequire="Ludeon.RimWorld.Biotech">NanostructuringChip</li>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <xpath>/Defs/RecipeDef[defName="AAH_MakeNeutrosynthesizer"]/fixedIngredientFilter/thingDefs</xpath>
+        <value>
+          <li MayRequire="Ludeon.RimWorld.Biotech">NanostructuringChip</li>
+        </value>
+      </li>
+    </operations>
   </Operation>
 
 </Patch>
