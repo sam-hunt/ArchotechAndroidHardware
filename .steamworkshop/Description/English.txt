@@ -56,9 +56,6 @@ A: That is Vanilla Races Expanded - Android's normal behaviour. This mod adds tw
 [b]Q: Is the thanatic/grav reactor imbalanced?[/b]
 A: Refill amounts, overcharge durations, and psychic sensitivity are all configurable in mod settings.
 
-[b]Q: Was this made using LLMs!?[/b]
-A: Some of the grunt code, and most localizations. I'm a software engineer by trade, and have been writing code for 25 years. All code is manually reviewed and tested; all bug reports and mod-conflicts followed up personally as time and detail allows. All art is either commissioned from humans, hand-authored in Krita, or both.
-
 [hr][/hr]
 [h2]Links[/h2]
 [url=https://github.com/sam-hunt/ArchotechAndroidHardware]GitHub[/url] - Source code, bug reports, and feature requests
